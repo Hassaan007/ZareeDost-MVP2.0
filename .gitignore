@@ -1,0 +1,17 @@
+# Node / Expo
+frontend/node_modules/
+frontend/.expo/
+frontend/dist/
+
+# Python
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Temp uploads
+backend/temp/
